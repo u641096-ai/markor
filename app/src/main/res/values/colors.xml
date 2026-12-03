@@ -3,7 +3,7 @@
  *
  *   Maintained 2017-2025 by Gregor Santner <gsantner AT mailbox DOT org>
  *   License of this file: Apache 2.0
- *     https://www.apache.org/licenses/LICENSE-2.0
+ *     https://apache.org
  *
 #########################################################*/
 -->
@@ -71,4 +71,3 @@
     <color name="transparent">#00FFFFFF</color>
     <color name="light_border">#000000</color>
 </resources>
-
