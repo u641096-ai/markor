@@ -21,19 +21,19 @@
     <color name="colorAccent">@color/accent</color>
 
     <!-- Color values -->
-    <color name="primary">#1E2135</color>
-    <color name="accent">#F04B4B</color>
-    <color name="divider">#808080</color>
+    <color name="primary">#FFFFFF</color>
+    <color name="accent">#000000</color>
+    <color name="divider">#000000</color>
 
-    <color name="accent_light">#FF9800</color>
-    <color name="default_link_color">#388E3C</color>
+    <color name="accent_light">#000000</color>
+    <color name="default_link_color">#000000</color>
 
-    <color name="light__background">#EEEEEE</color>
-    <color name="light__primary_text">#DE000000</color>
-    <color name="light__secondary_text">#99000000</color>
-    <color name="light__file">#757575</color>
-    <color name="light__folder">#757575</color>
-    <color name="attachment_dialog_action_button_background">#CACACA</color>
+    <color name="light__background">#FFFFFF</color>
+    <color name="light__primary_text">#FF000000</color>
+    <color name="light__secondary_text">#FF000000</color>
+    <color name="light__file">#000000</color>
+    <color name="light__folder">#000000</color>
+    <color name="attachment_dialog_action_button_background">#FFFFFF</color>
 
     <color name="dark__background">@color/dark_grey</color>
     <color name="dark__primary_text">#DDFFFFFF</color>
@@ -67,7 +67,7 @@
     <color name="nord_bg_light">#ECEFF4</color>
     <color name="nord_fg_light">#2E3440</color>
 
-    <color name="link">#FF1EA3FD</color>;
+    <color name="link">#FF000000</color>
     <color name="transparent">#00FFFFFF</color>
-    <color name="light_border">@color/lighter_grey</color>
+    <color name="light_border">#000000</color>
 </resources>
