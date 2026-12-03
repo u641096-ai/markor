@@ -10,7 +10,7 @@
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:android="http://schemas.android.com/apk/res/android">
 
     <style name="AppTheme.Unified.StartupFlash" parent="AppTheme.Unified">
-        <item name="android:windowBackground">@color/dark__background</item>
+        <item name="android:windowBackground">@color/white</item>
     </style>
 
     <style name="AppTheme.Unified" parent="Theme.AppCompat.DayNight.DarkActionBar">
@@ -24,9 +24,9 @@
         <item name="preferenceTheme">@style/AppTheme.PreferenceTheme</item>
         <item name="dialogTheme">@style/Theme.AppCompat.DayNight.Dialog.Rounded</item>
         <item name="alertDialogTheme">@style/Theme.AppCompat.DayNight.Dialog.Rounded</item>
-        <item name="colorPrimaryDark">@color/dark__background</item>
-        <item name="android:actionModeBackground">@color/dark__background</item>
-        <item name="actionModeBackground">@color/dark__background</item>
+        <item name="colorPrimaryDark">@color/primary</item>
+        <item name="android:actionModeBackground">@color/primary</item>
+        <item name="actionModeBackground">@color/primary</item>
         <item name="colorPrimary">@color/primary</item>
         <item name="colorAccent">@color/accent</item>
         <item name="android:windowBackground">@color/background</item>
@@ -40,6 +40,10 @@
         <item name="android:windowSharedElementExitTransition" tools:targetApi="lollipop">@android:transition/move</item>
         <item name="android:statusBarColor" tools:targetApi="lollipop">@color/primary</item>
         <item name="android:navigationBarColor" tools:targetApi="lollipop">@color/primary</item>
+
+        <!-- Android V23+ Light status bar icons (black clock/battery on white bar) -->
+        <item name="android:windowLightStatusBar" tools:targetApi="m">true</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">true</item>
 
         <!-- Android V28 options; ignore IDE warnings -->
         <item name="android:dialogCornerRadius" tools:targetApi="p">@dimen/dialog_corner_radius</item>
@@ -56,17 +60,22 @@
         <item name="android:layout">@layout/opoc_pref_category_text</item>
     </style>
 
-    <style name="LightTextToolbarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar">
+    <style name="LightTextToolbarOverlay" parent="ThemeOverlay.AppCompat.Light">
         <item name="android:actionModeBackground">@color/primary</item>
         <item name="actionModeBackground">@color/primary</item>
 
-        <item name="android:textColorPrimary">@color/dark__primary_text</item>
-        <item name="android:actionMenuTextColor">@color/dark__primary_text</item>
-        <item name="actionMenuTextColor">@color/dark__primary_text</item>
-        <item name="android:textColorSecondary">@color/dark__secondary_text</item>
+        <item name="android:textColorPrimary">@color/black</item>
+        <item name="android:actionMenuTextColor">@color/black</item>
+        <item name="actionMenuTextColor">@color/black</item>
+        <item name="android:textColorSecondary">@color/black</item>
+        <item name="colorControlNormal">@color/black</item>
     </style>
 
-    <style name="AppTheme.Light.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar" />
+    <style name="AppTheme.Light.AppBarOverlay" parent="ThemeOverlay.AppCompat.Light">
+        <item name="android:textColorPrimary">@color/black</item>
+        <item name="android:textColorSecondary">@color/black</item>
+        <item name="colorControlNormal">@color/black</item>
+    </style>
 
     <!-- reduced spacing -->
     <style name="LessSpaceActionButtonStyle" parent="Widget.AppCompat.ActionButton">
