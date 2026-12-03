@@ -13,7 +13,7 @@
         <item name="android:windowBackground">@color/white</item>
     </style>
 
-    <style name="AppTheme.Unified" parent="Theme.AppCompat.Light.NoActionBar">
+    <style name="AppTheme.Unified" parent="Theme.AppCompat.DayNight.DarkActionBar">
         <item name="android:windowActionModeOverlay">true</item>
         <item name="windowActionModeOverlay">true</item>
         <item name="windowActionBarOverlay">true</item>
@@ -31,13 +31,6 @@
         <item name="colorAccent">@color/accent</item>
         <item name="android:windowBackground">@color/background</item>
         <item name="dialogCornerRadius">@dimen/dialog_corner_radius</item>
-
-        <!-- 아이콘 및 텍스트 기본 색상을 검정색으로 통일 -->
-        <item name="colorControlNormal">@color/black</item>
-        <item name="android:textColorPrimary">@color/black</item>
-        <item name="android:textColorSecondary">@color/black</item>
-        <item name="actionMenuTextColor">@color/black</item>
-        <item name="android:actionMenuTextColor">@color/black</item>
 
         <!-- Android V21 options; ignore IDE warnings -->
         <item name="android:windowContentTransitions" tools:targetApi="lollipop">true</item>
